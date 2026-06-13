@@ -1,0 +1,25 @@
+# 浏览器配置
+browser:
+  headless: false          # true=无头模式, false=有头模式（方便调试）
+  slow_mo: 500             # 操作间隔(ms)，调试时调大，正式跑时调小
+  viewport:
+    width: 1280
+    height: 720
+
+# 测试环境 URL
+urls:
+  base: "https://the-internet.herokuapp.com"
+  login: "https://the-internet.herokuapp.com/login"
+  search: "https://demoqa.com"
+
+# 超时设置(ms)
+timeout:
+  navigation: 30000        # 页面加载超时
+  action: 10000            # 操作超时
+  element: 5000            # 元素等待超时
+
+# 测试数据
+test_data:
+  valid_user:
+    username: "tomsmith"
+    password: "SuperSecretPassword!"

@@ -1,0 +1,21 @@
+[project]
+name = "firefox-test"
+version = "0.1.0"
+description = "Firefox 自动化测试练习项目 (Playwright + Python)"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "playwright>=1.60.0",
+    "pytest>=9.0.3",
+    "pytest-html>=4.2.0",
+    "pytest-playwright>=0.8.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+    "smoke: 冒烟测试",
+    "regression: 回归测试",
+    "login: 登录相关测试",
+    "wip: 正在开发中",
+]
